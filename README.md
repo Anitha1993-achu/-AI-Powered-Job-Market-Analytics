@@ -1,5 +1,6 @@
  # 🤖 AI-Powered Job Market Analytics Dashboard
- <img width="822" height="410" alt="AI Job market Project Dashboard" src="https://github.com/user-attachments/assets/6a51f8c1-8b6c-443f-9dea-e08609d45b76" />
+ 
+ <img width="936" height="412" alt="AI job market final dashboard 1" src="https://github.com/user-attachments/assets/846ddd5a-a948-45c5-ac0e-0b7a718c5b1f" />
 
 ## 📌 Project Overview
 
